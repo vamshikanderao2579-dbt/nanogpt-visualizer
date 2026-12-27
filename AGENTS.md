@@ -7,8 +7,9 @@ what this repo is for, how it is structured, and how the owner learns.
 
 1. `.context/README.md` — what this repo is and how the context files fit together
 2. `.context/walkthrough.md` — file-by-file tour, data flow, how to run everything
-3. `.context/concepts.md` — the pretraining concepts this repo teaches, from scratch
-4. `.context/learning.md` — how the owner learns; how to teach, not just build
+3. `.context/components.md` — the six pieces (tokenizer, transformer, training loop, generation, evaluation, visualizer) in plain words
+4. `.context/concepts.md` — the pretraining concepts this repo teaches, from scratch
+5. `.context/learning.md` — how the owner learns; how to teach, not just build
 
 ## Rules for agents
 
