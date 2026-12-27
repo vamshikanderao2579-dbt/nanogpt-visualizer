@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Training artifacts (regenerate with train.py / visualize.py)
+checkpoint.pt
+*.pt
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

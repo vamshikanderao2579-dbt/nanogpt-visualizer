@@ -1,0 +1,3 @@
+# CPU build of torch is enough; use the CUDA build on a GPU box.
+torch>=2.0
+numpy>=1.24  # visualizer PCA/heatmaps only
